@@ -74,7 +74,7 @@ The build requires the `-DTARGET_CHIP=<chip>` parameter. The CMake configuration
 5. Applies target-local size workarounds where needed, such as `-fdata-sections` only for ESP8266 `miniz_obj`.
 6. Runs `tools/elf2json.py` as a post-build step to generate the JSON stub file.
 
-The SPI transport is built as a plugin (`spi_transport_plugin.c`) for the chips whose SPI slave driver exists in esp-stub-lib: ESP32-S2, ESP32-S3, ESP32-C2, ESP32-C3 and ESP32-P4. The frame buffers always use the SPI slave DMA alignment (`SLAVE_SPI_DMA_ALIGN`), because the plugin receives into them and cannot change the base stub's layout.
+The SPI transport is built as a plugin (`spi_transport_plugin.c`) for the chips whose SPI slave driver exists in esp-stub-lib: ESP32-S2, ESP32-S3, ESP32-C2, ESP32-C3, ESP32-H2, ESP32-H21 and ESP32-P4. The frame buffers always use the SPI slave DMA alignment (`SLAVE_SPI_DMA_ALIGN`), because the plugin receives into them and cannot change the base stub's layout.
 
 The SDIO transport is built as a plugin (`sdio_transport_plugin.c`) for the chips whose SDIO slave driver exists in esp-stub-lib: ESP32-C5, ESP32-C6 and ESP32-C61.
 

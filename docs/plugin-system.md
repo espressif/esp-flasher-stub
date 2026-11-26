@@ -139,7 +139,7 @@ Plugins are not supported on ESP8266 or ESP32. All other chips (ESP32-S2, ESP32-
 | Plugin | Chips |
 |---|---|
 | [NAND](plugins/nand-flash.md) | ESP32-S3 |
-| [SPI transport](plugins/spi-transport.md) | ESP32-C2, ESP32-C3, ESP32-P4, ESP32-S2, ESP32-S3 |
+| [SPI transport](plugins/spi-transport.md) | ESP32-C2, ESP32-C3, ESP32-H2, ESP32-H21, ESP32-P4, ESP32-S2, ESP32-S3 |
 | [SDIO transport](plugins/sdio-transport.md) | ESP32-C5, ESP32-C6, ESP32-C61 |
 
 On ESP32-S3 the SPI transport plugin is stacked after the NAND plugin.

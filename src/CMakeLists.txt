@@ -117,7 +117,7 @@ if(NOT TARGET_CHIP STREQUAL "esp8266" AND NOT TARGET_CHIP STREQUAL "esp32")
 
     # ---- Plugins available for this chip ------------------------------------
     set(NAND_PLUGIN_CHIPS esp32s3)
-    set(SPI_PLUGIN_CHIPS esp32c2 esp32c3 esp32p4-rev1 esp32p4 esp32s2 esp32s3)
+    set(SPI_PLUGIN_CHIPS esp32c2 esp32c3 esp32h2 esp32h21 esp32p4-rev1 esp32p4 esp32s2 esp32s3)
     set(SDIO_PLUGIN_CHIPS esp32c5 esp32c6 esp32c61)
 
     if(TARGET_CHIP IN_LIST NAND_PLUGIN_CHIPS)
