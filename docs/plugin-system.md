@@ -134,15 +134,13 @@ The generated fragment replaces the older `-Wl,--defsym` approach: `compute_plug
 
 ## Chip Support
 
-Plugins are not supported on ESP8266 or ESP32. All other chips (ESP32-S2, ESP32-S3, ESP32-C3, etc.) have the FPT and the transport hook built in to the base stub. These plugins ship today:
+Plugins are not supported on ESP8266 or ESP32. All other chips (ESP32-S2, ESP32-S3, ESP32-C3, etc.) have the FPT and the transport hook built in to the base stub. These plugins ship today. The page of each plugin lists the chips that support it:
 
-| Plugin | Chips |
-|---|---|
-| [NAND](plugins/nand-flash.md) | ESP32-S3 |
-| [SPI transport](plugins/spi-transport.md) | ESP32-C2, ESP32-C3, ESP32-H2, ESP32-H21, ESP32-P4, ESP32-S2, ESP32-S3 |
-| [SDIO transport](plugins/sdio-transport.md) | ESP32-C5, ESP32-C6, ESP32-C61 |
+- [NAND](plugins/nand-flash.md#supported-mcus)
+- [SPI transport](plugins/spi-transport.md#supported-mcus)
+- [SDIO transport](plugins/sdio-transport.md#supported-mcus)
 
-On ESP32-S3 the SPI transport plugin is stacked after the NAND plugin.
+On a chip that supports both the NAND and the SPI transport plugin, the SPI transport plugin is stacked after the NAND plugin.
 
 ## Adding a New Plugin
 

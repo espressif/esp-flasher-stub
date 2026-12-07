@@ -4,7 +4,7 @@ The SDIO transport lets a host talk to the stub over the SDIO download interface
 
 ## Supported MCUs
 
-ESP32-C5, ESP32-C6 and ESP32-C61: the chips whose SDIO slave driver exists in esp-stub-lib. The regular build embeds the plugin as `plugins.sdio` in `<target>.json` for these chips. ESP32 and ESP8266 do not support the plugin system.
+ESP32-C5, ESP32-C6 and ESP32-C61: the chips whose SDIO slave driver exists in esp-stub-lib. The regular build embeds the plugin as `plugins.sdio` in `<target>.json` for these chips.
 
 ## Protocol Overview
 
