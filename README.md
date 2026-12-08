@@ -102,7 +102,7 @@ The SPI transport lets [esp-serial-flasher](https://github.com/espressif/esp-ser
 
 ### SDIO Transport
 
-The SDIO transport lets a host talk to the stub over the SDIO download interface. Like SPI, it is a [transport plugin](docs/plugins/sdio-transport.md) that the regular build embeds in `<target>.json` for ESP32-C5, ESP32-C6 and ESP32-C61.
+The SDIO transport lets a host talk to the stub over the SDIO download interface. Like SPI, it is a [transport plugin](docs/plugins/sdio-transport.md) that the regular build embeds in `<target>.json` for every chip that supports it.
 
 ## How to Use with Esptool
 

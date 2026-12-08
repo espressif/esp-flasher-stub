@@ -11,7 +11,7 @@ The W25N01GVxxxG/T/R family is supported (1 Gbit, SPI NAND).
 
 ### Supported MCUs
 
-**ESP32-S3 only** (for now). Support for additional chips is planned. ESP32 and ESP8266 do not support the plugin system and will not be supported.
+**ESP32-S3 only** (for now). Support for additional chips is planned.
 
 ## NAND Geometry (W25N01GV)
 
@@ -25,7 +25,7 @@ The W25N01GVxxxG/T/R family is supported (1 Gbit, SPI NAND).
 
 ## Protocol Overview
 
-NAND support is implemented as a [plugin](../plugin-system.md) that runs on top of the base stub. The base stub JSON for ESP32-S3 includes a `plugins.nand` section with the plugin binary, its load address and its start function, `entry`. The host tool detects the plugin via the `plugins` key in the stub JSON and loads it when NAND operations are requested.
+NAND support is implemented as a [plugin](../plugin-system.md) that runs on top of the base stub. The base stub JSON for each supported chip includes a `plugins.nand` section with the plugin binary, its load address and its start function, `entry`. The host tool detects the plugin via the `plugins` key in the stub JSON and loads it when NAND operations are requested.
 
 Loading sequence: the host writes `plugins.nand.entry` into a slot of `plugin_start[]` in the base `.data`, and uploads `plugins.nand.text` at `plugins.nand.text_start` together with the base stub. At boot the stub runs `nand_plugin_start()`, which zeroes the plugin's `.bss` and writes the NAND handlers into the Function Pointer Table (FPT). After that, the host issues plugin opcodes using the same transport framing as base stub commands: SLIP for UART/USB transports and raw frames for SDIO and SPI.
 

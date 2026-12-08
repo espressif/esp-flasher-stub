@@ -4,7 +4,7 @@ The SPI transport lets [esp-serial-flasher](https://github.com/espressif/esp-ser
 
 ## Supported MCUs
 
-ESP32-C2, ESP32-C3, ESP32-P4 (including revision 1), ESP32-S2 and ESP32-S3: the chips whose SPI slave driver exists in esp-stub-lib. The regular build embeds the plugin as `plugins.spi` in `<target>.json` for these chips. ESP32 and ESP8266 do not support the plugin system.
+ESP32-C2, ESP32-C3, ESP32-H2, ESP32-H21, ESP32-P4 (including revision 1), ESP32-S2 and ESP32-S3: the chips whose SPI slave driver exists in esp-stub-lib. The regular build embeds the plugin as `plugins.spi` in `<target>.json` for these chips.
 
 ## Protocol Overview
 
