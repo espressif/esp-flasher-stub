@@ -1,3 +1,18 @@
+## v2.1.0 (2026-12-09)
+
+### ✨ New Features
+
+- Support SPI for esp32h2 and esp32h21 and fix USB-OTG transmit *(Vojtech Piroch - f196f43)*
+
+### 🐛 Bug Fixes
+
+- **flash**: scale 4-byte ready wait to block erase time *(Vojtech Piroch - d55a6fe)*
+
+### 📖 Documentation
+
+- Mention the chips of each plugin only once *(Vojtech Piroch - a2d6123)*
+
+
 ## v2.0.0 (2026-11-13)
 
 ### 🚨 Breaking changes
