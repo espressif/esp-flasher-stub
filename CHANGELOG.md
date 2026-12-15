@@ -1,3 +1,11 @@
+## v2.1.1 (2026-12-15)
+
+### 🐛 Bug Fixes
+
+- **esp32s31**: disable watchdogs on USB *(Vojtech Piroch - a4dbe99)*
+- **transport**: disable watchdogs on USB-OTG *(Jaroslav Burian - 222f83d)*
+
+
 ## v2.1.0 (2026-12-09)
 
 ### ✨ New Features
