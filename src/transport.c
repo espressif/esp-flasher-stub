@@ -105,6 +105,7 @@ const struct stub_transport_ops *stub_transport_init(int transport)
         return transport_plugin.init();
 
     case TRANSPORT_USB_OTG:
+        stub_lib_clock_disable_watchdogs();
         stub_lib_usb_otg_rominit_intr_attach(USB_INTERRUPT_SOURCE, slip_recv_byte);
         slip_set_tx_fn(stub_lib_usb_otg_tx_one_char);
         slip_set_flush_fn(stub_lib_usb_otg_tx_flush);
