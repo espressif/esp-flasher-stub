@@ -1,3 +1,10 @@
+## v2.2.0 (2026-12-16)
+
+### ✨ New Features
+
+- **esp32c2,esp32c3**: enable clock boost on UART and bump esp-stub-lib *(Jaroslav Burian - fdd0724)*
+
+
 ## v2.1.1 (2026-12-15)
 
 ### 🐛 Bug Fixes
