@@ -58,17 +58,7 @@ void esp_main(void)
 #if defined(ESP32) || defined(ESP32S2) || defined(ESP32S3) || defined(ESP32P4) || defined(ESP32P4_REV1) ||           \
     defined(ESP32S31) || defined(ESP32H21) || defined(ESP32H4) || defined(ESP32C6) || defined(ESP32C2) ||            \
     defined(ESP32C3)
-    uint32_t rom_baudrate = stub_lib_uart_rominit_get_baudrate();
-    if (rom_baudrate == 0) {
-        // ROM download mode defaults to 115200 baud.
-        rom_baudrate = 115200;
-    }
-
-    stub_lib_clock_init();
-
-    // The boost changes the UART source clock. Reprogram the divider for the
-    // ROM link baud, else UART logging and the OHAI/handshake are corrupted.
-    stub_lib_uart_rominit_set_baudrate(UART_NUM_0, rom_baudrate);
+    stub_lib_clock_init_preserve_uart(UART_NUM_0);
 #else
     if (transport == TRANSPORT_USB_OTG || transport == TRANSPORT_USB_SERIAL_JTAG || transport == TRANSPORT_PLUGIN) {
         stub_lib_clock_init();
