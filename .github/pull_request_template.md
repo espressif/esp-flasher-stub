@@ -1,4 +1,4 @@
-<!-- Follow the contribution guide: https://github.com/espressif/esp-flasher-stub/blob/master/docs/development-guide.md#contributing
+<!-- Follow the development guide: https://github.com/espressif/esp-flasher-stub/blob/master/docs/development-guide.md#development
 Write outside the comment markers.
 Do not list changed files or functions, and do not restate the diff.
 State only facts you verified. -->

@@ -9,7 +9,7 @@ This project has replaced the deprecated [legacy flasher stub of esptool](https:
 ## Documentation
 
 - [Architecture](docs/architecture.md) - Firmware architecture, source code structure, modules, and build system internals
-- [Development Guide](docs/development-guide.md) - Contributing guidelines, testing, CI/CD, and release process
+- [Development Guide](docs/development-guide.md) - Reporting issues, development setup, testing, CI/CD, and release process
 - [Plugin System](docs/plugin-system.md) - Runtime-loadable plugin architecture and guide for adding new plugins
 - [NAND Flash Support](docs/plugins/nand-flash.md) - NAND flash programming support (preview)
 - [SPI Transport](docs/plugins/spi-transport.md) - SPI slave transport plugin for esp-serial-flasher
@@ -107,7 +107,7 @@ The SDIO transport lets a host talk to the stub over the SDIO download interface
 ## How to Use with Esptool
 
 1. Install the latest esptool from the `master` branch as described in [Testing the Latest Code](https://docs.espressif.com/projects/esptool/en/latest/esp32/contributing.html#testing-the-latest-code).
-2. Obtain the flasher stub binaries as JSON files either from the [releases page](https://github.com/espressif/esp-flasher-stub/releases) or from the artifacts of your pull request.
+2. Obtain the flasher stub binaries as JSON files either from the [releases page](https://github.com/espressif/esp-flasher-stub/releases) or from the artifacts of a [Build and release](https://github.com/espressif/esp-flasher-stub/actions/workflows/build_and_release.yml) workflow run.
 3. Replace the esptool JSON files in the `esptool/targets/stub_flasher` directory with the obtained JSON files.
 
     Example copy command (adjust the path to your esptool directory):
@@ -122,7 +122,7 @@ The flasher stub operates through upload, initialization, handshake (`OHAI` over
 
 ## Contributing
 
-Read the [Contributing](docs/development-guide.md#contributing) section of the Development Guide before you open an issue or a pull request.
+We do not accept pull requests. We value issues that explain a bug well, or that define a feature clearly and explain why it should be added. Read the [Contributing](docs/development-guide.md#contributing) section of the Development Guide before you open an issue.
 
 ## How to Release (for Maintainers Only)
 
