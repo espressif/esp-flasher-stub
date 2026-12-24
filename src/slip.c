@@ -114,11 +114,13 @@ void slip_recv_byte(uint8_t byte)
             if (s_rx_len > 0) {
                 frame_buffer_mark_complete(s_rx_len);
                 s_rx_buf = NULL;    /* main loop rearmed via slip_recv_poll */
+                s_state = STATE_NO_FRAME;
             }
-            /* else: zero-length frame (C0 C0 gap) — keep buffer armed so
-             * the ISR can immediately start the next real frame. */
+            /* else: zero-length frame (C0 C0 gap) — treat this END as the start
+             * of the next frame. After a damaged frame, the previous END may have
+             * been a closing one. Leaving the frame here would then drop every
+             * following frame. */
             s_rx_len = 0;
-            s_state = STATE_NO_FRAME;
         } else if (byte == SLIP_ESC) {
             s_state = STATE_ESCAPING;
         } else {
